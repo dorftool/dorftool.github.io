@@ -25,10 +25,11 @@ section .line{padding:7px 0;border-bottom:1px solid #e0e4d9}aside{padding:17px 2
 <main>
 <nav><strong>DorfTool</strong><a href="https://github.com/dorftool/dorftool.github.io">GitHub 仓库 ↗</a></nav>
 <header>
-<div><small>Windows 插件　·　1.3.24.2　/　V9.4</small>
+<div><small>Windows x64　·　1.3.24.2　/　V9.4</small>
 <h1>筑梦颂助手</h1>
 <p>在 Dorfromantik 里预览合适的落点和方向，查看任务与旗子的进度。你可以自己摆放，也可以开启自动落子。</p>
-<a class="btn" href="https://github.com/dorftool/dorftool.github.io/archive/refs/heads/main.zip">下载项目 ZIP</a><a href="#start">如何安装</a></div>
+<a class="btn" href="https://github.com/dorftool/dorftool.github.io/releases/download/v1.3.24.2/DorfTool-Portable-win-x64.zip">下载解压即用版 ↓</a><a href="#start">如何安装</a>
+<div style="margin-top:12px"><small>ZIP · 82.7 MiB　<a href="https://github.com/dorftool/dorftool.github.io/releases/tag/v1.3.24.2">版本说明与校验值</a></small></div></div>
 <div class="panel" aria-label="示例面板，非实时数据">
 <div class="line"><small>游戏内面板 · 示例</small><b>辅助开启</b></div>
 <div class="line"><strong style="font-size:21px">积分 753,520</strong><b>余牌 63</b></div>
@@ -38,11 +39,12 @@ section .line{padding:7px 0;border-bottom:1px solid #e0e4d9}aside{padding:17px 2
 </div>
 </header>
 <section id="start">
-<div><h2>首次安装</h2>
-<ol><li>准备 Windows 版游戏、BepInEx 5（Mono x64）和 Python 3.13 x64。</li>
-<li>备份存档，退出游戏。解压项目，在 PowerShell 运行 <code>install.ps1</code>，指定游戏目录。首次安装需要联网。</li>
-<li>进入对局，按 <kbd>G</kbd> 开启辅助，再按 <kbd>V</kbd> 预览推荐。自动落子会直接改变当前对局。</li></ol>
-<a href="https://github.com/dorftool/dorftool.github.io/blob/main/README.md">查看安装命令与排查说明 →</a></div>
+<div><h2>解压到游戏目录即可使用</h2>
+<small>已含插件框架和本地运行环境，无需安装 Python 或运行脚本。</small>
+<ol style="margin-top:16px"><li>退出游戏并备份存档。在 Steam 库中右键《筑梦颂》，选择「管理 → 浏览本地文件」。</li>
+<li>把 ZIP 里的<b>全部内容</b>解压到这里。确认 <code>BepInEx</code> 文件夹和 <code>Dorfromantik.exe</code> 在同一层，外面不要再套一层文件夹。</li>
+<li>进入对局，按 <kbd>G</kbd> 开启辅助，按 <kbd>V</kbd> 预览推荐。按 <kbd>F8</kbd> 会实际落子。</li></ol>
+<small>已有模组？先备份并移走冲突文件，避免直接覆盖。<br><a href="https://github.com/dorftool/dorftool.github.io/blob/main/README.md#troubleshooting">排查与卸载 →</a></small></div>
 <div><h2>游戏快捷键</h2>
 <div class="line"><span>开关辅助</span><kbd>G</kbd></div>
 <div class="line"><span>预览推荐</span><kbd>V</kbd></div>
