@@ -1,0 +1,974 @@
+{
+  "horizon": 50,
+  "training": [
+    517023,
+    274136,
+    406219,
+    612983,
+    380612,
+    970513,
+    616384,
+    739028,
+    162057,
+    483210,
+    713024
+  ],
+  "counts": {
+    "task": [
+      1594,
+      26855
+    ],
+    "task/1": [
+      247,
+      399
+    ],
+    "task/1/Agriculture": [
+      58,
+      69
+    ],
+    "task/1/Agriculture/minimum": [
+      31,
+      39
+    ],
+    "task/1/Agriculture/minimum/3": [
+      17,
+      17
+    ],
+    "task/2": [
+      342,
+      889
+    ],
+    "task/2/Water": [
+      82,
+      269
+    ],
+    "task/2/Water/minimum": [
+      61,
+      190
+    ],
+    "task/2/Water/minimum/2": [
+      8,
+      16
+    ],
+    "task/1/Forest": [
+      58,
+      143
+    ],
+    "task/1/Forest/minimum": [
+      58,
+      143
+    ],
+    "task/1/Forest/minimum/3": [
+      35,
+      35
+    ],
+    "task/2/Water/minimum/1": [
+      18,
+      136
+    ],
+    "task/4": [
+      530,
+      1704
+    ],
+    "task/4/Forest": [
+      130,
+      281
+    ],
+    "task/4/Forest/minimum": [
+      130,
+      281
+    ],
+    "task/4/Forest/minimum/2": [
+      7,
+      12
+    ],
+    "task/4/Water": [
+      71,
+      338
+    ],
+    "task/4/Water/minimum": [
+      48,
+      193
+    ],
+    "task/4/Water/minimum/2": [
+      6,
+      15
+    ],
+    "task/8": [
+      398,
+      4177
+    ],
+    "task/8/Village": [
+      86,
+      747
+    ],
+    "task/8/Village/minimum": [
+      57,
+      544
+    ],
+    "task/8/Village/minimum/2": [
+      1,
+      61
+    ],
+    "task/8/Agriculture": [
+      100,
+      1012
+    ],
+    "task/8/Agriculture/minimum": [
+      57,
+      362
+    ],
+    "task/8/Agriculture/minimum/3": [
+      44,
+      162
+    ],
+    "task/8/TrainTracks": [
+      29,
+      1077
+    ],
+    "task/8/TrainTracks/minimum": [
+      21,
+      707
+    ],
+    "task/8/TrainTracks/minimum/2": [
+      7,
+      129
+    ],
+    "task/4/Village": [
+      120,
+      303
+    ],
+    "task/4/Village/minimum": [
+      83,
+      214
+    ],
+    "task/4/Village/minimum/3": [
+      69,
+      105
+    ],
+    "flag": [
+      480,
+      3444
+    ],
+    "flag/3": [
+      78,
+      500
+    ],
+    "flag/3/Forest": [
+      48,
+      120
+    ],
+    "flag/2": [
+      221,
+      619
+    ],
+    "flag/2/Forest": [
+      64,
+      142
+    ],
+    "task/4/Agriculture": [
+      139,
+      492
+    ],
+    "task/4/Agriculture/minimum": [
+      70,
+      156
+    ],
+    "task/4/Agriculture/minimum/3": [
+      68,
+      115
+    ],
+    "task/4/TrainTracks": [
+      70,
+      290
+    ],
+    "task/4/TrainTracks/minimum": [
+      46,
+      197
+    ],
+    "task/4/TrainTracks/minimum/2": [
+      26,
+      114
+    ],
+    "task/4/TrainTracks/exact": [
+      24,
+      93
+    ],
+    "task/4/TrainTracks/exact/2": [
+      8,
+      26
+    ],
+    "flag/1": [
+      112,
+      205
+    ],
+    "flag/1/Forest": [
+      28,
+      41
+    ],
+    "task/8/Village/minimum/1": [
+      14,
+      298
+    ],
+    "task/2/Agriculture": [
+      87,
+      309
+    ],
+    "task/2/Agriculture/minimum": [
+      39,
+      110
+    ],
+    "task/2/Agriculture/minimum/3": [
+      27,
+      27
+    ],
+    "task/9": [
+      77,
+      19686
+    ],
+    "task/9/Forest": [
+      26,
+      3359
+    ],
+    "task/9/Forest/minimum": [
+      26,
+      3359
+    ],
+    "task/9/Forest/minimum/1": [
+      6,
+      1451
+    ],
+    "task/1/Village": [
+      59,
+      89
+    ],
+    "task/1/Village/minimum": [
+      37,
+      50
+    ],
+    "task/1/Village/minimum/3": [
+      25,
+      25
+    ],
+    "flag/5": [
+      21,
+      1546
+    ],
+    "flag/5/Agriculture": [
+      6,
+      514
+    ],
+    "task/2/Agriculture/exact": [
+      48,
+      199
+    ],
+    "task/2/Agriculture/exact/3": [
+      30,
+      31
+    ],
+    "flag/4": [
+      48,
+      574
+    ],
+    "flag/4/Agriculture": [
+      19,
+      175
+    ],
+    "flag/1/Agriculture": [
+      58,
+      84
+    ],
+    "task/9/Agriculture": [
+      18,
+      4119
+    ],
+    "task/9/Agriculture/minimum": [
+      10,
+      1947
+    ],
+    "task/9/Agriculture/minimum/2": [
+      3,
+      316
+    ],
+    "task/9/Agriculture/minimum/1": [
+      0,
+      1166
+    ],
+    "flag/3/Agriculture": [
+      21,
+      144
+    ],
+    "flag/2/Agriculture": [
+      81,
+      222
+    ],
+    "task/2/TrainTracks": [
+      68,
+      133
+    ],
+    "task/2/TrainTracks/minimum": [
+      49,
+      112
+    ],
+    "task/2/TrainTracks/minimum/2": [
+      19,
+      60
+    ],
+    "task/2/TrainTracks/exact": [
+      19,
+      21
+    ],
+    "task/2/TrainTracks/exact/2": [
+      2,
+      2
+    ],
+    "task/1/Village/exact": [
+      22,
+      39
+    ],
+    "task/1/Village/exact/3": [
+      16,
+      25
+    ],
+    "task/1/TrainTracks": [
+      39,
+      53
+    ],
+    "task/1/TrainTracks/minimum": [
+      31,
+      45
+    ],
+    "task/1/TrainTracks/minimum/3": [
+      12,
+      12
+    ],
+    "task/1/TrainTracks/exact": [
+      8,
+      8
+    ],
+    "task/1/TrainTracks/exact/3": [
+      8,
+      8
+    ],
+    "task/9/Forest/minimum/3": [
+      20,
+      1126
+    ],
+    "task/4/Forest/minimum/3": [
+      118,
+      151
+    ],
+    "task/2/Village": [
+      61,
+      104
+    ],
+    "task/2/Village/minimum": [
+      21,
+      23
+    ],
+    "task/2/Village/minimum/3": [
+      18,
+      20
+    ],
+    "task/9/Agriculture/exact": [
+      8,
+      2172
+    ],
+    "task/9/Agriculture/exact/2": [
+      3,
+      506
+    ],
+    "flag/5/Forest": [
+      13,
+      861
+    ],
+    "task/4/Agriculture/exact": [
+      69,
+      336
+    ],
+    "task/4/Agriculture/exact/3": [
+      63,
+      126
+    ],
+    "task/9/Village": [
+      11,
+      4513
+    ],
+    "task/9/Village/minimum": [
+      8,
+      2850
+    ],
+    "task/9/Village/minimum/3": [
+      7,
+      1142
+    ],
+    "task/8/TrainTracks/minimum/3": [
+      13,
+      148
+    ],
+    "task/8/Agriculture/exact": [
+      43,
+      650
+    ],
+    "task/8/Agriculture/exact/1": [
+      0,
+      250
+    ],
+    "task/4/TrainTracks/minimum/3": [
+      20,
+      68
+    ],
+    "flag/4/Forest": [
+      23,
+      330
+    ],
+    "task/8/Forest": [
+      115,
+      512
+    ],
+    "task/8/Forest/minimum": [
+      115,
+      512
+    ],
+    "task/8/Forest/minimum/3": [
+      110,
+      246
+    ],
+    "task/9/Water": [
+      19,
+      5060
+    ],
+    "task/9/Water/exact": [
+      4,
+      2237
+    ],
+    "task/9/Water/exact/2": [
+      3,
+      487
+    ],
+    "task/2/TrainTracks/minimum/3": [
+      20,
+      28
+    ],
+    "task/9/Village/minimum/2": [
+      0,
+      652
+    ],
+    "task/8/Forest/minimum/2": [
+      5,
+      31
+    ],
+    "task/9/Village/minimum/1": [
+      1,
+      1056
+    ],
+    "task/8/Water": [
+      68,
+      829
+    ],
+    "task/8/Water/exact": [
+      28,
+      418
+    ],
+    "task/8/Water/exact/3": [
+      20,
+      104
+    ],
+    "task/2/Forest": [
+      44,
+      74
+    ],
+    "task/2/Forest/minimum": [
+      44,
+      74
+    ],
+    "task/2/Forest/minimum/3": [
+      39,
+      66
+    ],
+    "task/1/Forest/minimum/1": [
+      15,
+      52
+    ],
+    "task/8/Water/exact/2": [
+      4,
+      76
+    ],
+    "task/9/Water/minimum": [
+      15,
+      2823
+    ],
+    "task/9/Water/minimum/3": [
+      14,
+      1005
+    ],
+    "task/1/Water": [
+      33,
+      45
+    ],
+    "task/1/Water/exact": [
+      11,
+      23
+    ],
+    "task/1/Water/exact/1": [
+      2,
+      14
+    ],
+    "task/4/Water/exact": [
+      23,
+      145
+    ],
+    "task/4/Water/exact/2": [
+      12,
+      26
+    ],
+    "flag/1/Water": [
+      9,
+      56
+    ],
+    "task/9/Water/minimum/1": [
+      0,
+      1176
+    ],
+    "task/9/TrainTracks": [
+      3,
+      2635
+    ],
+    "task/9/TrainTracks/minimum": [
+      3,
+      1575
+    ],
+    "task/9/TrainTracks/minimum/1": [
+      3,
+      632
+    ],
+    "task/8/Agriculture/exact/3": [
+      43,
+      261
+    ],
+    "task/4/Water/exact/1": [
+      3,
+      88
+    ],
+    "task/9/Village/exact": [
+      3,
+      1663
+    ],
+    "task/9/Village/exact/3": [
+      2,
+      601
+    ],
+    "task/9/Village/exact/2": [
+      0,
+      415
+    ],
+    "task/9/TrainTracks/minimum/2": [
+      0,
+      578
+    ],
+    "task/9/Water/minimum/2": [
+      1,
+      642
+    ],
+    "task/2/Agriculture/exact/2": [
+      12,
+      25
+    ],
+    "task/2/Agriculture/exact/1": [
+      6,
+      143
+    ],
+    "task/9/Agriculture/exact/3": [
+      5,
+      977
+    ],
+    "task/9/Agriculture/minimum/3": [
+      7,
+      465
+    ],
+    "task/9/Village/exact/1": [
+      1,
+      647
+    ],
+    "task/9/TrainTracks/minimum/3": [
+      0,
+      365
+    ],
+    "task/9/Water/exact/1": [
+      0,
+      1120
+    ],
+    "task/1/Forest/minimum/2": [
+      8,
+      56
+    ],
+    "task/9/TrainTracks/exact": [
+      0,
+      1060
+    ],
+    "task/9/TrainTracks/exact/3": [
+      0,
+      486
+    ],
+    "task/9/Forest/minimum/2": [
+      0,
+      782
+    ],
+    "task/8/Village/exact": [
+      29,
+      203
+    ],
+    "task/8/Village/exact/3": [
+      28,
+      134
+    ],
+    "task/8/Village/minimum/3": [
+      42,
+      185
+    ],
+    "task/2/Water/exact": [
+      21,
+      79
+    ],
+    "task/2/Water/exact/1": [
+      5,
+      51
+    ],
+    "task/4/Village/exact": [
+      37,
+      89
+    ],
+    "task/4/Village/exact/3": [
+      33,
+      49
+    ],
+    "task/9/Water/exact/3": [
+      1,
+      630
+    ],
+    "task/2/Village/exact": [
+      40,
+      81
+    ],
+    "task/2/Village/exact/3": [
+      30,
+      34
+    ],
+    "task/1/Water/minimum": [
+      22,
+      22
+    ],
+    "task/1/Water/minimum/1": [
+      2,
+      2
+    ],
+    "task/8/TrainTracks/exact": [
+      8,
+      370
+    ],
+    "task/8/TrainTracks/exact/3": [
+      8,
+      148
+    ],
+    "task/4/TrainTracks/exact/3": [
+      16,
+      35
+    ],
+    "task/2/TrainTracks/exact/3": [
+      17,
+      19
+    ],
+    "task/9/TrainTracks/exact/2": [
+      0,
+      357
+    ],
+    "task/8/Water/exact/1": [
+      4,
+      238
+    ],
+    "task/1/Agriculture/exact": [
+      27,
+      30
+    ],
+    "task/1/Agriculture/exact/3": [
+      18,
+      19
+    ],
+    "task/9/Agriculture/exact/1": [
+      0,
+      689
+    ],
+    "task/8/Water/minimum": [
+      40,
+      411
+    ],
+    "task/8/Water/minimum/3": [
+      25,
+      179
+    ],
+    "task/4/Water/minimum/3": [
+      40,
+      51
+    ],
+    "flag/5/Village": [
+      2,
+      78
+    ],
+    "task/8/Water/minimum/2": [
+      5,
+      136
+    ],
+    "flag/4/Village": [
+      6,
+      21
+    ],
+    "task/8/Agriculture/minimum/2": [
+      10,
+      44
+    ],
+    "task/1/Water/minimum/3": [
+      10,
+      10
+    ],
+    "task/2/Water/minimum/3": [
+      35,
+      38
+    ],
+    "flag/5/Water": [
+      0,
+      77
+    ],
+    "task/2/Water/exact/3": [
+      10,
+      16
+    ],
+    "task/1/Water/exact/3": [
+      8,
+      8
+    ],
+    "task/4/Agriculture/minimum/2": [
+      1,
+      12
+    ],
+    "task/1/Agriculture/exact/2": [
+      4,
+      4
+    ],
+    "task/4/Agriculture/minimum/1": [
+      1,
+      29
+    ],
+    "task/2/TrainTracks/minimum/1": [
+      10,
+      24
+    ],
+    "flag/4/Water": [
+      0,
+      34
+    ],
+    "task/8/Water/minimum/1": [
+      10,
+      96
+    ],
+    "flag/3/Water": [
+      6,
+      116
+    ],
+    "task/1/TrainTracks/minimum/1": [
+      14,
+      28
+    ],
+    "flag/2/Water": [
+      40,
+      161
+    ],
+    "task/8/TrainTracks/exact/2": [
+      0,
+      83
+    ],
+    "task/8/TrainTracks/exact/1": [
+      0,
+      139
+    ],
+    "flag/3/TrainTracks": [
+      0,
+      93
+    ],
+    "flag/2/TrainTracks": [
+      16,
+      46
+    ],
+    "flag/1/TrainTracks": [
+      9,
+      9
+    ],
+    "task/4/TrainTracks/minimum/1": [
+      0,
+      15
+    ],
+    "task/4/Water/minimum/1": [
+      2,
+      127
+    ],
+    "task/9/TrainTracks/exact/1": [
+      0,
+      217
+    ],
+    "task/8/TrainTracks/minimum/1": [
+      1,
+      430
+    ],
+    "task/4/Agriculture/exact/1": [
+      1,
+      183
+    ],
+    "flag/5/TrainTracks": [
+      0,
+      16
+    ],
+    "flag/4/TrainTracks": [
+      0,
+      14
+    ],
+    "task/2/Water/exact/2": [
+      6,
+      12
+    ],
+    "task/8/Agriculture/minimum/1": [
+      3,
+      156
+    ],
+    "task/4/TrainTracks/exact/1": [
+      0,
+      32
+    ],
+    "flag/2/Village": [
+      20,
+      48
+    ],
+    "task/8/Agriculture/exact/2": [
+      0,
+      139
+    ],
+    "task/4/Agriculture/exact/2": [
+      5,
+      27
+    ],
+    "flag/3/Village": [
+      3,
+      27
+    ],
+    "task/1/Agriculture/minimum/1": [
+      13,
+      21
+    ],
+    "task/1/Village/minimum/2": [
+      3,
+      4
+    ],
+    "task/1/Village/minimum/1": [
+      9,
+      21
+    ],
+    "task/2/Agriculture/minimum/1": [
+      8,
+      67
+    ],
+    "task/1/Agriculture/exact/1": [
+      5,
+      7
+    ],
+    "task/4/Forest/minimum/1": [
+      5,
+      118
+    ],
+    "task/1/Water/minimum/2": [
+      10,
+      10
+    ],
+    "task/2/Forest/minimum/1": [
+      2,
+      2
+    ],
+    "task/2/Forest/minimum/2": [
+      3,
+      6
+    ],
+    "task/4/Village/minimum/2": [
+      3,
+      8
+    ],
+    "task/4/Village/minimum/1": [
+      11,
+      101
+    ],
+    "task/4/Water/exact/3": [
+      8,
+      31
+    ],
+    "task/8/Forest/minimum/1": [
+      0,
+      235
+    ],
+    "task/2/Village/minimum/1": [
+      2,
+      2
+    ],
+    "flag/1/Village": [
+      8,
+      15
+    ],
+    "task/8/Village/exact/1": [
+      0,
+      6
+    ],
+    "task/8/Village/exact/2": [
+      1,
+      63
+    ],
+    "task/2/Agriculture/minimum/2": [
+      4,
+      16
+    ],
+    "task/4/Village/exact/2": [
+      4,
+      31
+    ],
+    "task/2/Village/exact/2": [
+      10,
+      22
+    ],
+    "task/1/Village/exact/2": [
+      1,
+      1
+    ],
+    "task/2/Village/minimum/2": [
+      1,
+      1
+    ],
+    "task/1/Water/exact/2": [
+      1,
+      1
+    ],
+    "task/1/Village/exact/1": [
+      5,
+      13
+    ],
+    "task/1/TrainTracks/minimum/2": [
+      5,
+      5
+    ],
+    "task/1/Agriculture/minimum/2": [
+      1,
+      1
+    ],
+    "task/4/Village/exact/1": [
+      0,
+      9
+    ],
+    "task/2/Village/exact/1": [
+      0,
+      25
+    ]
+  }
+}

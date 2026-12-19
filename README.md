@@ -1,62 +1,49 @@
-# 筑梦颂工具
-Tool for Dorfromantik
+# DorfTool · 筑梦颂助手
 
-[dorftool.github.io](https://dorftool.github.io)
+Dorfromantik 的 Windows 桌面辅助插件。当前稳定版 **PerfectSlotOnly 1.3.24.2 / V9.4**，不是在线游戏或网页版计算器。
 
+[使用说明](https://dorftool.github.io/) · [问题反馈](https://github.com/dorftool/dorftool.github.io/issues)
 
-1 先按顺序输入需要的边
-2 输出需要的地块样子
-3 输入当前的地块
-4 输出匹配结果
+## 首次安装
 
-## 边缘种类
-草  树  村  田  铁  河  湖  空
+1. 准备 Windows x64、Steam 版 Dorfromantik、BepInEx 5（Unity Mono x64）、Python 3.13 x64（包含 pip、venv）。先启动一次游戏确认 BepInEx 已加载，然后退出游戏。
+2. [下载并解压项目](https://github.com/dorftool/dorftool.github.io/archive/refs/heads/main.zip)，或克隆本仓库。安装前备份存档。不要直接覆盖已有的插件与模型。
+3. 在解压目录打开 PowerShell，把路径改成包含 Dorfromantik.exe 的文件夹：
 
-## 组件
-### 输入组件
-- 4**2 八个按钮 分别为
-草  树  村  田  铁  河  湖  空
-- 按钮图标选用游戏截图的1/6
-- 输入完成
-- 顺时针输入
-### 图案拼接组件(view)
-- 接受列表
-- 按照列表使用1/6截图拼接成图案
-### 录入组件
-- 使用**输入组件**添加需求地块
-- 保存为**需求地块数组**
-- **需求地块数组**存储到localstorage
-- **需求地块数组** 通过**图案拼接** 可视化展示所需要地块
-
-### 检索组件
-- 使用**输入组件**输入**检索地块**
-- 输入完成后 使用**算法**在**需求地块数组**搜索匹配的需求地块
-
-## 算法
-输入: **需求地块数组**,**检索地块**
-输出: **需求地块数组**内完全匹配**检索地块**的地块
-
-**需求地块数组**每一项 由 **草  树  村  田  铁  河  湖  空** 组成长度为6的字符串
-**检索地块**由 **草  树  村  田  铁  河  湖** 组成长度为6的字符串
-除了同名可以匹配外, 
-**草**可以匹配**湖**,**河**可以匹配**湖**,**湖**可以匹配**草 湖**,**空**可以匹配**所有**
-
-需求地块拼接成长度11的字符串
-检索地块生成一个正则 
-```js
-// 需求地块数组
-const list = ["村树草草草草","草空草空草空"]
-// 拼接后的需求地块数组
-const list11 = ["村树草草草草村树草草草","草空草空草空草空草空草"]
-// 匹配地块数组
-const find = "湖湖湖草草草"
-// 生成正则
-const reg = /[湖草河空][湖草河空][湖草河空][湖`草空][湖草空][湖草空]/
-// 循环匹配
-"村树草草草草村树草草草".search(/[湖草河空][湖草河空][湖草河空][湖草空][湖草空][湖草空]/)
-// -1 没匹配到
-"草空草空草空草空草空草".search(/[湖草河空][湖草河空][湖草河空][湖草空][湖草空][湖草空]/)
-// 0 匹配到
-// 匹配结果
-const res = "草空草空草空"
+```powershell
+.\install.ps1 -GameDir 'D:\SteamLibrary\steamapps\common\Dorfromantik'
 ```
+
+可用 `-Python '路径\python.exe'` 指定解释器。首次构建会从 NuGet 获取 Roslyn 4.8.0，或传入 `-CompilerPath` 指向本地 csc.exe。脚本在游戏目录创建独立虚拟环境，从 PyTorch CPU 源与 Python 包索引安装依赖；无需 CUDA。脚本只适用于全新安装，遇到已有目录会停止。若安装中断，请先检查并移走本次创建的残留目录。
+
+4. 进入对局后按 **G** 打开辅助，等面板显示“区域任务”。先用 **V** 预览，确认方向后再按 **F8** 切换自动落子。自动落子会实际改变当前存档。F9 连局也会自动开始新一局。
+
+| 键 | 操作 |
+| --- | --- |
+| G | 开关辅助 |
+| V | 定位并预览推荐 |
+| F7 | 详细、精简、隐藏面板 |
+| F8 | 开关自动落子 |
+| F9 | 失败后自动再开 / 取消倒计时 |
+| F10 | 切换策略，默认 V9.4 区域任务 |
+
+**等效手牌** = 当前余牌 + 已知任务与待封旗子在未来 50 手内的估计奖励。这是统计估计，不是保证还会抽到的牌数。表格的完成、已封、失败只累计本次载入之后的事件。推荐耗时不含全部动画和等待时间。
+
+## 项目与排查
+
+- `plugin/`：C# 插件源码，单独编译可用 `plugin\build.ps1 -GameDir <游戏目录>`。仅编译 DLL 不会自动安装模型。
+- `worker/`：本机 Python 推理代码、权重、概率表与估值统计。与游戏插件通过标准输入输出通信。历史训练模块为推理依赖，不提供原始游戏资源、私人对局或完整训练环境。
+- `models/`：本地备用网络及启动所需模型。部分旧策略保留内部版本标记。
+- `docs/`：静态说明页，无须 npm 或后端。
+
+若未出现面板或显示“备用”，查看 `BepInEx\LogOutput.log`。可在游戏目录运行以下命令，看到 `READY 93-panel971-` 后按 Ctrl+C 退出：
+
+```powershell
+.\BepInEx\PerfectSlotOnlyLogs\.venv\Scripts\python.exe -I -B -u .\BepInEx\PerfectSlotOnlyLogs\panel971\worker93.py
+```
+
+对局日志保存在 `BepInEx\PerfectSlotOnlyLogs`，长局可能生成较大文件，分享前请检查路径与存档信息。卸载时先退出游戏，移走 `BepInEx\plugins\PerfectSlotOnly.dll`，按需清理本插件安装的 `panel971`、`.venv` 和三个模型文件，保留需要的日志。
+
+## 来源
+
+本插件基于 [zr-gao/Dorfromantik_PerfectSlotOnly](https://github.com/zr-gao/Dorfromantik_PerfectSlotOnly) 的工作继续开发。DorfTool 是非官方工具，与游戏开发商无隶属关系。仓库保留旧站的 LICENSE；它不替代上游项目、游戏或第三方依赖自身的权利声明。

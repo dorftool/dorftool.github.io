@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="DorfTool 筑梦颂助手，提供本地落子推荐、任务统计和自动摆放。查看 Windows 插件安装方法与快捷键。">
+<title>DorfTool · 筑梦颂助手</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5eb;color:#203e37;font:16px/1.75 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:990px;padding:0 6%;margin:auto}nav,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:16px}
+nav{padding:24px 0;border-bottom:1px solid #cfd8ca}a{color:#216456;text-underline-offset:4px}nav a{text-decoration:none}
+strong{font-size:22px;letter-spacing:-.6px}strong:before{content:"⬢";color:#c37837;margin-right:10px}
+header{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:28px;padding:64px 0}
+small,footer{font-size:14px;color:#516a5f}h1{font-size:clamp(36px,5vw,58px);letter-spacing:-.04em;line-height:1.2;margin:12px 0}
+p{color:#466055;margin:16px 0 24px}.btn{display:inline-block;padding:10px 21px;color:white;background:#216456;border-radius:8px;text-decoration:none;margin-right:18px}
+.btn:hover{background:#14463c}.panel{background:#153632;color:#f6f6ec;border-radius:16px;padding:22px 24px;box-shadow:0 10px 0 #dae2d4}
+.panel small{color:#bfd4c7}.panel b{color:#9ae1bf}.panel .line{padding:7px 0}.panel .line:first-child{border-bottom:1px solid #48655b;margin-bottom:10px}
+section{border-top:1px solid #cfd8ca;display:grid;grid-template-columns:1.25fr 1fr;gap:52px;padding:32px 0}h2{font-size:22px;margin:0 0 15px}
+ol{padding-left:1.45em;margin:0}li{padding:0 0 14px 5px}li::marker{color:#9d5322;font-weight:bold}kbd{font:600 14px monospace;background:#fffef7;padding:3px 7px;border:1px solid #c9d2c3;border-bottom-width:3px;border-radius:6px}
+section .line{padding:7px 0;border-bottom:1px solid #e0e4d9}aside{padding:17px 20px;background:#e8eddf;border-radius:10px;font-size:15px}footer{padding:28px 0}
+@media(max-width:680px){header,section{grid-template-columns:1fr;padding:30px 0;gap:24px}.panel{padding:15px 19px}body{font-size:15px}footer{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<main>
+<nav><strong>DorfTool</strong><a href="https://github.com/dorftool/dorftool.github.io">GitHub 仓库 ↗</a></nav>
+<header>
+<div><small>Windows 插件　·　1.3.24.2　/　V9.4</small>
+<h1>筑梦颂助手</h1>
+<p>在 Dorfromantik 里预览合适的落点和方向，查看任务与旗子的进度。你可以自己摆放，也可以开启自动落子。</p>
+<a class="btn" href="https://github.com/dorftool/dorftool.github.io/archive/refs/heads/main.zip">下载项目 ZIP</a><a href="#start">如何安装</a></div>
+<div class="panel" aria-label="示例面板，非实时数据">
+<div class="line"><small>游戏内面板 · 示例</small><b>辅助开启</b></div>
+<div class="line"><strong style="font-size:21px">积分 753,520</strong><b>余牌 63</b></div>
+<div class="line"><span>等效手牌</span><b>约 77.9</b></div>
+<div class="line"><small>任务 +11.2</small><small>封旗 +3.7</small></div>
+<div class="line"><span>完美拼接</span><span>7,952　·　96.3%</span></div>
+</div>
+</header>
+<section id="start">
+<div><h2>首次安装</h2>
+<ol><li>准备 Windows 版游戏、BepInEx 5（Mono x64）和 Python 3.13 x64。</li>
+<li>备份存档，退出游戏。解压项目，在 PowerShell 运行 <code>install.ps1</code>，指定游戏目录。首次安装需要联网。</li>
+<li>进入对局，按 <kbd>G</kbd> 开启辅助，再按 <kbd>V</kbd> 预览推荐。自动落子会直接改变当前对局。</li></ol>
+<a href="https://github.com/dorftool/dorftool.github.io/blob/main/README.md">查看安装命令与排查说明 →</a></div>
+<div><h2>游戏快捷键</h2>
+<div class="line"><span>开关辅助</span><kbd>G</kbd></div>
+<div class="line"><span>预览推荐</span><kbd>V</kbd></div>
+<div class="line"><span>切换面板</span><kbd>F7</kbd></div>
+<div class="line"><span>自动落子 / 暂停</span><kbd>F8</kbd></div>
+<div class="line"><span>失败后自动再开</span><kbd>F9</kbd></div>
+<div class="line"><span>切换策略</span><kbd>F10</kbd></div></div>
+</section>
+<aside><b>等效手牌怎么看？</b> 当前余牌加上未来 50 手内可能通过任务和封旗获得的奖励。估值用来判断余量，不代表一定能拿到这些牌。</aside>
+<footer><span>非官方工具 · 在本机运行</span><a href="https://github.com/dorftool/dorftool.github.io/issues">反馈问题 ↗</a></footer>
+</main>
+</body>
+</html>

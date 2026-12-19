@@ -1,0 +1,13 @@
+{
+  "base": "a2ddd9645d8aa5816309f76f9ef369b7fc46225fbbd7c82d91503142aa886eb3",
+  "model": "panel971",
+  "weights": {
+    "progress": 0.25,
+    "shared": 0.15,
+    "seal": 0.5,
+    "failure": 0.35,
+    "damage": 0.65,
+    "island": 0.35,
+    "room": 0.25
+  }
+}
