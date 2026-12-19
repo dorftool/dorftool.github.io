@@ -6,7 +6,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT))
-from v7_worker import unpack, environment, torch
+from v7_worker import unpack, environment
 from v8_regions import FastGame
 from v8 import choose, NAMES, np
 
@@ -29,7 +29,6 @@ def choice(line,fill,weights):
 
 
 if __name__=='__main__':
-    torch.set_num_threads(1)
     weights,digest = load(ROOT/'best.json')
     fill = environment()
     print('READY '+digest,flush=True)

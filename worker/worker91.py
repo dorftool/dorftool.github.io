@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT))
 from v81_worker import load_policy,choice as original
-from v7_worker import unpack,environment,torch
+from v7_worker import unpack,environment
 from v8_cuda import Atlas
 from policy91 import Game,decide,supply,np
 from policy82 import DIGEST
@@ -28,7 +28,6 @@ def choice(text,legacy,fill,policy):
     return ','.join(map(str,result))
 
 if __name__=='__main__':
-    torch.set_num_threads(1)
     if sha(ROOT/'best.json')!=DIGEST:raise ValueError('Unverified baseline')
     policy,digest,_=load_policy(ROOT)
     legacy=environment()

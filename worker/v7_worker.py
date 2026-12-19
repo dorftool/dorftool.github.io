@@ -6,8 +6,7 @@ import hashlib
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT))
 from dll_simulator import DllGame
-from survival_v61 import environment, torch
-from v7 import SCHEMA, Player, frame
+from survival_v61 import environment
 from train_radius3_fast import INDEX
 from dorfromantik_env import Tile, Quest
 from dll_simulator import GeneratedTile
@@ -43,36 +42,3 @@ def unpack(line, rules):
             s.quests.append(Quest(p,t.quest_terrain,t.quest_target,t.quest_flag,
                                   bool(f&4),bool(f&8),bool(f&8),t.exact))
     return g
-
-
-def load(path):
-    torch.set_num_threads(1)
-    data = torch.load(path,weights_only=True,map_location='cpu')
-    if data['schema']!=SCHEMA:
-        raise ValueError('Wrong V7 checkpoint')
-    model = Player()
-    model.load_state_dict(data['weights'])
-    return model.eval()
-
-
-def choice(g,fill,net):
-    f = frame(g,fill)
-    i = net.choose(f)
-    x,y = f.batch[3][i]
-    return f'{x},{y},{f.batch[4][i]}'
-
-
-def main():
-    path = ROOT/'best.pt'
-    net = load(path)
-    fill = environment()
-    print('READY '+hashlib.sha256(path.read_bytes()).hexdigest()[:10],flush=True)
-    for line in sys.stdin:
-        try:
-            print(choice(unpack(line,fill.rules),fill,net),flush=True)
-        except Exception as e:
-            print('ERROR '+type(e).__name__,flush=True)
-
-
-if __name__=='__main__':
-    main()

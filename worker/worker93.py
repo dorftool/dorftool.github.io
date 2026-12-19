@@ -3,7 +3,7 @@ from pathlib import Path
 import sys,json
 ROOT=Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT))
-from worker91 import choice as old,load_policy,torch,environment,Atlas,supply,DIGEST,sha,np
+from worker91 import choice as old,load_policy,environment,Atlas,supply,DIGEST,sha,np
 from policy93 import Game93,Projection,baseline,rank,ev
 from generation_v9 import Rules9
 from sim92 import Card,Segment,ELEMENT,Group,Job,region,add
@@ -196,7 +196,6 @@ def reserve971(g,stats):
     return totals
 
 def main():
-    torch.set_num_threads(1)
     checkpoint=json.loads((ROOT/'selected.json').read_bytes())
     if checkpoint['base']!=DIGEST or sha(ROOT/'best.json')!=DIGEST:
         raise ValueError('Incorrect policy')

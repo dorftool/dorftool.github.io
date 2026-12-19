@@ -1,0 +1,20 @@
+DorfTool · 筑梦颂助手　1.3.24.2 / V9.4　Windows x64
+https://dorftool.github.io/
+
+退出游戏，备份存档。在 Steam 中右键游戏 → 管理 → 浏览本地文件。
+将压缩包里的全部内容复制到 Dorfromantik.exe 所在文件夹。
+确认 BepInEx 和 Dorfromantik.exe 在同一层，无需运行安装脚本。
+已有其他模组或同名文件？先备份并移走旧框架和插件，避免混装。
+
+进入对局后按 G 打开辅助，等面板显示“区域任务”。按 V 预览推荐。
+F7 切换面板，F8 开关自动落子，F9 开关失败后再开，F10 切换策略。
+自动操作会改变对局；请先在新局试用。
+
+排查：BepInEx\LogOutput.log。对局记录在 BepInEx\PerfectSlotOnlyLogs。
+停用：退出游戏后移走 BepInEx\plugins\PerfectSlotOnly.dll。
+完整卸载：备份需要的日志，只移除本包新增的文件，恢复原有备份。
+
+非官方工具，基于 https://github.com/zr-gao/Dorfromantik_PerfectSlotOnly 开发。
+框架来自上游 2.5 整合包，不含原版游戏或存档。第三方许可见
+BepInEx\DorfTool-Licenses 及 PerfectSlotOnlyLogs\runtime 下的
+LICENSE.txt 和 numpy-2.4.1.dist-info\licenses。

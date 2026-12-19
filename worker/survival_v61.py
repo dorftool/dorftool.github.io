@@ -1,6 +1,6 @@
 """Visible-state V6.1: expected future perfect refunds, including adjacent tiles."""
 import numpy as np
-from survival_v6 import environment, fresh, advance, encode, scores, Residual, spawn_count, torch
+from survival_v6 import environment, encode, spawn_count
 from train_radius3_fast import INDEX, MATCH, RADIUS3_OFFSETS
 from train_radius3_v4 import OPP, POW, RING, AROUND, add
 SCHEMA='survival-6.1'
@@ -12,16 +12,6 @@ FAR = np.array([[RADIUS3_OFFSETS.index(add(add((0,0),d),j)) for j in ((d-1)%6,d,
 OUTER = np.array([[[RADIUS3_OFFSETS.index(add(RADIUS3_OFFSETS[h],j))
                     for j in range(6)] for h in group] for group in FAR])
 D=np.arange(6)
-
-
-def load(path):
-    model=Residual()
-    if path:
-        data=torch.load(path,weights_only=True,map_location='cpu')
-        if data['schema']!=SCHEMA:
-            raise ValueError('Wrong V6.1 schema')
-        model.load_state_dict(data['weights'])
-    return model.eval()
 
 
 def cover(cost, fits):
@@ -111,11 +101,3 @@ def inputs(game,b,fill,reference=False,signals=None):
     if reference:
         return base,x,(center[idx],codes[idx],edges,previews,clean[idx],outer[idx])
     return base,x
-
-
-def decide(game,fill,net):
-    b=encode(game)
-    if b is None:
-        return None
-    base,x=inputs(game,b,fill)
-    return b,base,x,scores(net,base,x)

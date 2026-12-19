@@ -55,13 +55,17 @@ namespace PerfectSlotOnly
             }
             try
             {
+                string portable = Path.Combine(directory, "runtime", "python.exe");
+                string python = File.Exists(portable) ? portable :
+                    Path.Combine(directory,".venv","Scripts","python.exe");
                 var info = new System.Diagnostics.ProcessStartInfo(
-                    Path.Combine(directory,".venv","Scripts","python.exe"),
+                    python,
                     "-I -B -u \"" + script + "\"");
                 info.UseShellExecute = false;
                 info.CreateNoWindow = true;
                 info.RedirectStandardInput = info.RedirectStandardOutput = true;
                 info.WorkingDirectory = root;
+                info.EnvironmentVariables["OPENBLAS_NUM_THREADS"] = "1";
                 var p = new Process { StartInfo = info };
                 p.OutputDataReceived += (sender,e) => {
                     if (sender != worker5) return;

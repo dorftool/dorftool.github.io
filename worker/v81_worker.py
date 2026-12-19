@@ -4,7 +4,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT))
-from v8_worker import load, unpack, torch, FastGame, choose, environment, np, json, hashlib
+from v8_worker import load, unpack, FastGame, choose, environment, np, json, hashlib
 from v81 import Guard, select
 from policy81 import Policy, SCHEMA, NAMES
 
@@ -66,7 +66,6 @@ def choice(line,fill,weights,guard):
 
 
 if __name__=='__main__':
-    torch.set_num_threads(1)
     weights,digest,guard = load_policy(ROOT)
     fill = environment()
     print('READY '+digest,flush=True)

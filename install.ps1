@@ -28,8 +28,6 @@ if ($CompilerPath) { $argsBuild.CompilerPath=$CompilerPath }
 & $Python -m venv $envDir
 if ($LASTEXITCODE) { throw 'Virtual environment creation failed.' }
 $exe="$envDir\Scripts\python.exe"
-& $exe -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.11.0
-if ($LASTEXITCODE) { throw 'PyTorch installation failed.' }
 & $exe -m pip install -r "$PSScriptRoot\requirements.txt"
 if ($LASTEXITCODE) { throw 'Dependency installation failed.' }
 $ready='' | & $exe -I -B -u "$PSScriptRoot\worker\worker93.py"
